@@ -1,0 +1,157 @@
+<!DOCTYPE html">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Practice</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Cormorant Garamond', serif;
+            letter-spacing: 0.5px;
+        }
+        
+        .hero-height {
+            height: calc(100vh - 80px);
+            min-height: 600px;
+        }
+    </style>
+
+</head>
+<body class="bg-white text-gray-800">
+    <nav class="w-full bg-white flex items-center justify-between px-8 py-4 shadow fixed top-0 z-10">
+        <div class="flex-shrink-0 flex items-center">
+            <h1 class="text-blue-600 font-bold text-3xl">Logo.</h1>
+        </div>
+        <div class="hidden md:flex">
+            <div class="ml-10 flex items-baseline space-x-8">
+                <a href="#home" class="text-sm px-3 py-2 font-medium text-gray-600 hover:text-blue-600">Home</a>
+                <a href="#about" class="text-sm px-3 py-2 font-medium text-gray-600 hover:text-blue-600">About</a>
+                <a href="#services" class="text-sm px-3 py-2 font-medium text-gray-600 hover:text-blue-600">Services</a>
+                <a href="#contact" class="text-sm px-3 py-2 font-medium text-gray-600 hover:text-blue-600">Contact</a>
+            </div>
+        </div>
+        <div class="md:block hidden">
+            <button class="px-8 py-3 border border-blue-600 text-blue-600 font-medium hover:bg-blue-600 hover:text-white transition duration-300">Sign Up</button>
+        </div>
+        <div class="md:hidden">
+            <button class="text-gray-600 hover:text-blue-600 focus:outline-none focus:text-blue-600">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!--hero section-->
+    <section class="hero-height relative pt-20 overflow-hidden flex items-center" id="home">
+        <div class="absolute inset-0 z-0">
+            <img src="fantasy-water-character.jpg" alt="" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/40"></div>
+        </div>
+        <div class="relative z-10 text-center max-w-7xl mx-auto px-4">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl text-white font-bold mb-6">Hero Text</h1>
+            <p class="max-w-3xl mx-auto text-xl md:text-2xl text-white">This is my first prectice using tailwindcss, and I'm so excited to use it. I hope to be great at it very soon!!</p>
+        </div>
+    </section>
+
+    <!--About Section-->
+    <section class="bg-white py-20 shadow max-w-7xl mx-auto" id="about">
+        <div class="lg:grid lg:grid-cols-2 lg:gap-8 items-center px-4 sm:px-6 lg:px-8">
+            <div class="mb-8 lg:mb-0">
+                <img src="giraffe-wild.jpg" alt="" class="w-full h-auto object-cover rounded-lg shadow-xl">
+            </div>
+            <div>
+                <span class="text-blue-600 font-medium mb-2 text-sm">About Me</span>
+                <h2 class="text-4xl font-bold mb-6">This is the About Section</h2>
+                <p class="text-gray-600 text-lg mb-6">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores labore quibusdam error.</p>
+                <p class="text-gray-600 text-lg mb-8">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam soluta, aut quibusdam beatae porro aperiam?</p>
+            </div>
+        </div>
+    </section>
+
+    <!--services section-->
+    <section class="bg-blue-100 text-gray-600 py-20" id="services">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h1 class="text-blue-600 font-medium text-3xl md:text-4xl lg:text-5xl">Featured Services</h1>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!--service 1-->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="https://picsum.photos/200/300" alt="" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mt-4 mb-2">Service Two</h3>
+                        <p class="text-blue-600">$63</p>  
+                    </div>
+                </div>
+                <!--service 2-->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="https://picsum.photos/300/300" alt="" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mt-4 mb-2">Service Three</h3>
+                        <p class="text-blue-600">$50</p>
+                    </div>
+                </div>
+                <!--service 3-->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="https://picsum.photos/400/300" alt="" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mt-4 mb-2">Service One</h3>
+                        <p class="text-blue-600">$85</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--Contact section-->
+    <section class="bg-white text-gray-600" id="contact">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12 lg:mb-0 mt-5">
+                <h2 class="font-bold text-4xl text-center text-blue-600">Contact Us</h2>
+            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 grid md:grid-cols-2 gap-12">
+                <form action="">
+                    <div>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" class="border border-gray-300 rounded-lg px-4 py-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Your Name" required>
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="border border-gray-300 rounded-lg px-4 py-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Your Email" required>
+                    </div>
+                    <div>
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" class="border border-gray-300 rounded-lg px-4 py-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Your Message"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition duration-300">Send Message</button>
+                    </div>
+                </form>
+                <div class="flex flex-col justify-center">
+                    <h3 class="mb-4 text-3xl">Or Reach Us On</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi nostrum recusandae culpa iste veniam exercitationem illo ea, omnis, inventore, molestias sunt explicabo ducimus suscipit earum illum! Officiis nihil sequi blanditiis?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--footer section-->
+    <footer class="bg-blue-800"> 
+        <div class="text-center font-medium text-sm py-2 text-white">
+            <p>&copy;WeDidIt</p>
+        </div>
+    </footer>
+</body>
+</html>
